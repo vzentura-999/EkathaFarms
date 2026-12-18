@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ekatha Farms | Empowering Farmers — Kerala Farmers Community under Ekatha Foundation</title>
+  <meta name="description" content="Ekatha Farms is a farmer-first community in Kerala under Ekatha Foundation (Reg No. WYD/CA/163/2024), empowering smallholder farmers through collective farming, fair pricing, sustainable agroforestry, and farm-to-fork traceability." />
+  <link rel="icon" type="image/png" href="assets/ekatha-farms-logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Malayalam:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- 1. Cinematic Opening Logo Splash Screen -->
+  <div class="intro-splash" id="introSplash" role="region" aria-label="Ekatha Farms Welcome Intro">
+    <div class="intro-splash__glow" aria-hidden="true"></div>
+    <div class="intro-splash__ring" aria-hidden="true"></div>
+    <div class="intro-splash__ring intro-splash__ring--inner" aria-hidden="true"></div>
+
+    <div class="intro-splash__content">
+      <span class="intro-splash__kicker">Ekatha Foundation Presents</span>
+      <div class="intro-splash__logo-wrap">
+        <img src="assets/ekatha-farms-logo.png" alt="Ekatha Farms — Empowering Farmers" class="intro-splash__logo" />
+      </div>
+      <p class="intro-splash__foundation">Kerala Farmer Community Collective • Wayanad</p>
+      <p class="intro-splash__ml ml-text">ഏകത ഫാംസ് — കർഷക ശാക്തീകരണം</p>
+      <div class="intro-splash__loader" aria-hidden="true">
+        <div class="intro-splash__bar"></div>
+      </div>
+    </div>
+
+    <button type="button" class="intro-splash__skip" id="skipIntroBtn">Enter Website &rarr;</button>
+  </div>
+
+  <!-- 2. Top Announcement Ribbon -->
+  <div class="top-ribbon">
+    <div class="container top-ribbon__inner">
+      <div class="top-ribbon__badge">
+        <span class="top-ribbon__dot" aria-hidden="true"></span>
+        <span>A Farmers Community under <strong>Ekatha Foundation</strong> • Wayanad, Kerala (Reg. No. WYD/CA/163/2024)</span>
+      </div>
+      <div class="top-ribbon__right">
+        <span class="ml-text">ഏകത ഫാംസ് — കർഷക ശാക്തീകരണം</span>
+        <a href="#join" class="top-ribbon__link" data-open-modal="farmer">Join Farmer Network &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Sticky Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-bar">
+      <a href="#top" class="brand-logo" aria-label="Ekatha Farms Home">
+        <img src="assets/ekatha-farms-logo.png" alt="Ekatha Farms — Empowering Farmers Logo" class="brand-logo__img" />
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#clusters">Kerala Clusters</a></li>
+        <li><a href="#value-chain">Farm-to-Fork</a></li>
+        <li><a href="#produce">Produce</a></li>
+        <li><a href="#traceability">Traceability</a></li>
+        <li><a href="#sustainability">Sustainability</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Toggle English and Malayalam">
+          <span id="langToggleText">EN / മലയാളം</span>
+        </button>
+        <button type="button" class="btn btn-primary" data-open-modal="farmer">
+          Join Ekatha Farms
+        </button>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Open navigation menu" aria-expanded="false">
+          &#9776;
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 4. Asymmetric Hero with Live Harvest Spotlight -->
+    <section class="hero">
+      <img src="assets/hero-wayanad.jpg" alt="Lush terraced spice gardens, banana plantations, and misty hills in Wayanad, Kerala" class="hero__bg" />
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div>
+          <div class="hero__eyebrow">
+            <span data-i18n="heroEyebrow">Of the Farmers • By the Farmers • For the Farmers — Kerala</span>
+          </div>
+
+          <h1 class="hero__title" data-i18n="heroTitle">
+            Empowering Kerala’s Farmers.<br />
+            <span>Cultivating Unity</span> from Soil to Market.
+          </h1>
+
+          <p class="hero__sub" data-i18n="heroSub">
+            Ekatha Farms is a grassroots farming community under <strong>Ekatha Foundation</strong>, uniting smallholder growers across Wayanad and Kerala to eliminate middlemen, encourage youth &amp; family farming, and bring traceable Kerala harvests straight to every table.
+          </p>
+
+          <div class="hero__cta-row">
+            <button type="button" class="btn btn-gold" data-open-modal="farmer">
+              Become a Member Farmer &rarr;
+            </button>
+            <a href="#produce" class="btn btn-outline-light">
+              Explore Kerala Harvests
+            </a>
+          </div>
+
+          <div class="hero__trust-pills">
+            <span class="hero__trust-pill">Reg. No. WYD/CA/163/2024</span>
+            <span class="hero__trust-pill">In Association with WCSS</span>
+            <span class="hero__trust-pill ml-text">കർഷകർക്കൊപ്പം, മണ്ണിനൊപ്പം</span>
+          </div>
+        </div>
+
+        <aside class="hero-spotlight" aria-label="Seasonal Harvest Spotlight">
+          <div class="hero-spotlight__img-wrap">
+            <img src="assets/produce-harvest.jpg" alt="Freshly harvested Kerala Nendran bananas, cardamom, black pepper, and Malabar coffee" class="hero-spotlight__img" />
+            <span class="hero-spotlight__tag">Wayanad &amp; Western Ghats Collective</span>
+          </div>
+          <div class="hero-spotlight__body">
+            <h3>Direct from Kerala’s Homesteads</h3>
+            <p>Every harvest is graded fairly at village hubs—giving farming families up to 84% of retail value.</p>
+            <div class="hero-spotlight__list">
+              <div class="hero-spotlight__row">
+                <span>Active Harvest Window</span>
+                <strong>Black Pepper &amp; Turmeric</strong>
+              </div>
+              <div class="hero-spotlight__row">
+                <span>Year-Round Fresh</span>
+                <strong>Nendran &amp; Virgin Coconut Oil</strong>
+              </div>
+              <div class="hero-spotlight__row">
+                <span>Cluster Transparency</span>
+                <a href="#traceability" style="color: var(--blue-ekatha); font-weight: 700;">Verify Batch Code &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 5. Floating Impact Strip -->
+    <div class="container impact-strip-wrap">
+      <div class="impact-strip reveal">
+        <div class="impact-stat">
+          <div class="impact-stat__num"><span class="counter" data-target="1250">0</span><span>+</span></div>
+          <div class="impact-stat__label">Farmer Families</div>
+          <div class="impact-stat__sub">Smallholder growers across Kerala clusters</div>
+        </div>
+        <div class="impact-stat">
+          <div class="impact-stat__num"><span class="counter" data-target="3800">0</span><span>+</span></div>
+          <div class="impact-stat__label">Acres Cultivated</div>
+          <div class="impact-stat__sub">Multi-tier spice, fruit &amp; paddy farms</div>
+        </div>
+        <div class="impact-stat">
+          <div class="impact-stat__num"><span class="counter" data-target="18">0</span></div>
+          <div class="impact-stat__label">Village Collection Hubs</div>
+          <div class="impact-stat__sub">Zero-middleman grading &amp; procurement</div>
+        </div>
+        <div class="impact-stat">
+          <div class="impact-stat__num"><span class="counter" data-target="100">0</span><span>%</span></div>
+          <div class="impact-stat__label">Farmer-First Governance</div>
+          <div class="impact-stat__sub">Community-led under Ekatha Foundation</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. Our Story & Ekatha Foundation Legacy -->
+    <section class="section" id="story">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <div class="story-media__frame">
+            <img src="assets/user-golden-pasture.jpg" alt="Cattle grazing on sunlit lush green pasture beneath tall trees at golden hour" style="object-position: center 68%;" />
+          </div>
+          <div class="story-media__float">
+            <div class="story-media__float-icon">EF</div>
+            <div>
+              <strong>Under Ekatha Foundation</strong>
+              <span>Empowering Unity &amp; Farmers • Reg No. WYD/CA/163/2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <span class="eyebrow" data-i18n="storyEyebrow">Our Story &amp; Purpose</span>
+          <h2 class="section-title" data-i18n="storyTitle">Born from Unity. Built to Make Farming Dignified &amp; Profitable.</h2>
+          <p class="section-desc">
+            Across Kerala’s lush valleys and highlands, dedicated farmers often face fragmented markets, volatile prices, and rising input costs. Inspired by India’s most successful farmer-owned collectives, <strong>Ekatha Farms</strong> brings growers together under <strong>Ekatha Foundation</strong> so every smallholder gains collective strength, modern agro-advisory, and assured fair returns.
+          </p>
+
+          <div class="pillar-list">
+            <div class="pillar-card">
+              <div class="pillar-card__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div>
+                <h3>Collective Farmer Ownership</h3>
+                <p>Built on the principle <em>“of the farmers, by the farmers, for the farmers”</em>—sharing infrastructure, knowledge, and market voice.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-card__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <div>
+                <h3>Fair Farm-Gate Pricing</h3>
+                <p>Direct cluster procurement eliminates middlemen commissions, ensuring more of every rupee stays with the farming family.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-card__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-4 6-8 6-12A6 6 0 0 0 6 10c0 4 2 8 6 12z"/><path d="M12 10v4"/></svg>
+              </div>
+              <div>
+                <h3>Encouraging Next-Gen Farming</h3>
+                <p>Hands-on training in climate-resilient crops, organic inputs, and agri-entrepreneurship to inspire Kerala’s youth and women SHGs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave Transition into Deep Emerald -->
+    <div class="wave-divider" style="background: var(--cream-bg);" aria-hidden="true">
+      <svg viewBox="0 0 1440 50" preserveAspectRatio="none">
+        <path d="M0,25 C360,55 1080,-5 1440,25 L1440,50 L0,50 Z" fill="#0d3220"></path>
+      </svg>
+    </div>
+
+    <!-- 7. Interactive Kerala Farming Clusters Explorer -->
+    <section class="section section--deep" id="clusters">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Across God’s Own Country</span>
+          <h2 class="section-title" style="color: #ffffff;" data-i18n="clustersTitle">Explore Our Kerala Farming Clusters</h2>
+          <p class="section-desc">
+            Select a district cluster below to see how Ekatha Farms organizes regional crops, village collection hubs, and farmer training across Kerala.
+          </p>
+        </div>
+
+        <div class="clusters-grid reveal">
+          <div class="cluster-map-card">
+            <div class="cluster-pills" role="tablist" aria-label="Kerala districts">
+              <button type="button" class="cluster-btn active" data-cluster="wayanad">Wayanad (HQ)</button>
+              <button type="button" class="cluster-btn" data-cluster="idukki">Idukki</button>
+              <button type="button" class="cluster-btn" data-cluster="palakkad">Palakkad</button>
+              <button type="button" class="cluster-btn" data-cluster="thrissur">Thrissur</button>
+              <button type="button" class="cluster-btn" data-cluster="kozhikode">Kozhikode</button>
+            </div>
+
+            <div class="kerala-map-svg-wrap">
+              <svg viewBox="0 0 360 320" width="100%" height="265" aria-label="Interactive map of Ekatha Farms Kerala clusters">
+                <defs>
+                  <linearGradient id="keralaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#2e7d32" stop-opacity="0.55" />
+                    <stop offset="100%" stop-color="#43a047" stop-opacity="0.28" />
+                  </linearGradient>
+                </defs>
+                <path d="M95,22 C130,18 156,42 162,70 C180,82 186,105 178,128 C196,144 214,162 216,188 C236,204 248,228 242,254 C258,274 264,296 244,306 C214,296 196,268 182,242 C164,215 148,186 136,158 C118,132 102,102 88,72 C76,48 76,26 95,22 Z"
+                      fill="url(#keralaGrad)" stroke="rgba(255,255,255,0.35)" stroke-width="2" />
+                <path d="M135,70 L114,92 L168,142 L156,168 L206,208" fill="none" stroke="rgba(242,183,5,0.45)" stroke-width="1.8" stroke-dasharray="4 4" />
+
+                <g class="map-node active" data-cluster="wayanad" transform="translate(135, 70)">
+                  <circle class="node-pulse" r="14"></circle>
+                  <circle class="node-dot" r="8"></circle>
+                  <text x="16" y="5" fill="#fff6d4" font-size="13" font-weight="700">Wayanad (HQ)</text>
+                </g>
+
+                <g class="map-node" data-cluster="kozhikode" transform="translate(114, 98)">
+                  <circle class="node-pulse" r="14"></circle>
+                  <circle class="node-dot" r="7"></circle>
+                  <text x="-82" y="4" fill="#e9f5ed" font-size="12" font-weight="600">Kozhikode</text>
+                </g>
+
+                <g class="map-node" data-cluster="palakkad" transform="translate(168, 142)">
+                  <circle class="node-pulse" r="14"></circle>
+                  <circle class="node-dot" r="7"></circle>
+                  <text x="14" y="4" fill="#e9f5ed" font-size="12" font-weight="600">Palakkad</text>
+                </g>
+
+                <g class="map-node" data-cluster="thrissur" transform="translate(154, 174)">
+                  <circle class="node-pulse" r="14"></circle>
+                  <circle class="node-dot" r="7"></circle>
+                  <text x="-66" y="4" fill="#e9f5ed" font-size="12" font-weight="600">Thrissur</text>
+                </g>
+
+                <g class="map-node" data-cluster="idukki" transform="translate(206, 208)">
+                  <circle class="node-pulse" r="14"></circle>
+                  <circle class="node-dot" r="7"></circle>
+                  <text x="14" y="5" fill="#e9f5ed" font-size="12" font-weight="600">Idukki</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="cluster-detail-card" id="clusterDetailCard" aria-live="polite">
+            <div class="cluster-detail-head">
+              <div>
+                <small style="color: var(--ink-muted); font-weight: 700; text-transform: uppercase;">Cluster Profile</small>
+                <h3 id="clusterTitle" style="font-family: var(--font-display); font-size: 1.75rem; margin: 0.2rem 0 0;">Wayanad Highlands Hub</h3>
+              </div>
+              <span class="cluster-badge" id="clusterBadge">Foundation HQ • Reg. WYD</span>
+            </div>
+
+            <p id="clusterDesc" style="color: var(--ink-body); margin: 0;">
+              Our flagship cluster across Sulthan Bathery, Mananthavady, and Kalpetta—home to multi-tier spice estates, aromatic Gandhakasala rice valleys, and solar-powered grading hubs under Ekatha Foundation.
+            </p>
+
+            <div class="cluster-stats">
+              <div class="cluster-stat-box">
+                <span>Grower Families</span>
+                <strong id="clusterGrowers">540+</strong>
+              </div>
+              <div class="cluster-stat-box">
+                <span>Collection Hubs</span>
+                <strong id="clusterHubs">8 Hubs</strong>
+              </div>
+              <div class="cluster-stat-box">
+                <span>Cultivated Area</span>
+                <strong id="clusterAcres">1,650 Acres</strong>
+              </div>
+            </div>
+
+            <div style="background: var(--green-tint); padding: 1rem 1.2rem; border-radius: var(--radius-md); font-size: 0.88rem; margin-bottom: 1.35rem;">
+              <strong style="color: var(--green-deep); display: block; margin-bottom: 0.2rem;">Signature Produce:</strong>
+              <span id="clusterCrops" style="color: var(--ink-body);">Karimunda Black Pepper, Golden Turmeric, Shade-Grown Coffee, Nendran Bananas &amp; Gandhakasala Rice</span>
+            </div>
+
+            <button type="button" class="btn btn-primary" data-open-modal="farmer">
+              Connect with This Cluster &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave Transition back to White -->
+    <div class="wave-divider" style="background: #164b31;" aria-hidden="true">
+      <svg viewBox="0 0 1440 50" preserveAspectRatio="none">
+        <path d="M0,25 C420,-5 1020,55 1440,25 L1440,50 L0,50 Z" fill="#ffffff"></path>
+      </svg>
+    </div>
+
+    <!-- 8. Integrated Farm-to-Fork Value Chain -->
+    <section class="section section--white" id="value-chain">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Integrated Ecosystem</span>
+          <h2 class="section-title" data-i18n="chainTitle">Our End-to-End Farm-to-Fork Value Chain</h2>
+          <p class="section-desc">
+            From soil health testing in Wayanad to traceable packaging for domestic and global kitchens, every step is guided by our farmer community. Click each stage to explore.
+          </p>
+        </div>
+
+        <div class="value-chain-grid">
+          <div class="chain-steps reveal" role="tablist" aria-label="Farm to fork stages">
+            <button type="button" class="chain-step-btn active" data-stage="0" role="tab" aria-selected="true">
+              <span class="chain-step-num">01</span>
+              <div>
+                <strong>Soil Health &amp; Bio-Input Advisory</strong>
+                <small>Free soil diagnostics, heirloom seedlings &amp; organic manure</small>
+              </div>
+            </button>
+            <button type="button" class="chain-step-btn" data-stage="1" role="tab" aria-selected="false">
+              <span class="chain-step-num">02</span>
+              <div>
+                <strong>Guided Sustainable Cultivation</strong>
+                <small>Field agronomists, intercropping &amp; residue-free practices</small>
+              </div>
+            </button>
+            <button type="button" class="chain-step-btn" data-stage="2" role="tab" aria-selected="false">
+              <span class="chain-step-num">03</span>
+              <div>
+                <strong>Village Collection &amp; Fair Grading</strong>
+                <small>Transparent digital weighing &amp; rapid payout at local hubs</small>
+              </div>
+            </button>
+            <button type="button" class="chain-step-btn" data-stage="3" role="tab" aria-selected="false">
+              <span class="chain-step-num">04</span>
+              <div>
+                <strong>Hygienic Packhouse &amp; Value Addition</strong>
+                <small>Solar spice drying, cold-pressed oils &amp; farm-fresh packs</small>
+              </div>
+            </button>
+            <button type="button" class="chain-step-btn" data-stage="4" role="tab" aria-selected="false">
+              <span class="chain-step-num">05</span>
+              <div>
+                <strong>Direct Market &amp; QR Traceability</strong>
+                <small>Every batch linked back to its Kerala farmer cluster</small>
+              </div>
+            </button>
+          </div>
+
+          <div class="chain-preview reveal" id="chainPreview">
+            <img src="assets/intergenerational-farming.jpg" alt="Senior farmer grandfather mentoring next-generation grower beside a healthy black pepper vine" class="chain-preview__img" id="chainPreviewImg" />
+            <div class="chain-preview__body">
+              <div>
+                <span class="chain-preview__tag" id="chainPreviewTag">Stage 01 • Soil &amp; Seed Foundation</span>
+                <h3 class="chain-preview__title" id="chainPreviewTitle">Soil Health &amp; Bio-Input Advisory</h3>
+                <p id="chainPreviewDesc">
+                  Every harvest begins with thriving soil. Our community agronomy teams conduct seasonal soil carbon and micronutrient testing across member plots, supplying Trichoderma-enriched compost, disease-free pepper cuttings, and bio-fertilizers at collective-negotiated rates.
+                </p>
+              </div>
+              <div class="chain-preview__metrics" id="chainPreviewMetrics">
+                <div class="chain-metric"><strong>35%</strong> Lower Input Cost</div>
+                <div class="chain-metric"><strong>100%</strong> Bio-Enriched Nurseries</div>
+                <div class="chain-metric"><strong>Seasonal</strong> Soil Health Cards</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Kerala Produce & Value-Added Photo Catalog -->
+    <section class="section" id="produce">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Harvested with Pride</span>
+          <h2 class="section-title" data-i18n="produceTitle">Authentic Kerala Produce, Spices &amp; Value-Added Foods</h2>
+          <p class="section-desc">
+            Grown by Ekatha Farms member families across Kerala—graded cleanly and delivered fresh from the farm gate.
+          </p>
+        </div>
+
+        <div class="produce-hero-banner reveal">
+          <img src="assets/traditional-home-garden.jpg" alt="Traditional Kerala homestead courtyard surrounded by coconut palms, banana groves, and pepper vines" class="produce-hero-banner__img" />
+          <div class="produce-hero-banner__text">
+            <span class="eyebrow">Direct from Kerala Clusters</span>
+            <h3 style="font-family: var(--font-display); font-size: 1.85rem; margin: 0 0 0.75rem;">
+              Pure Western Ghats Spices, Tropical Fruits &amp; Homestead Staples
+            </h3>
+            <p style="color: var(--ink-body); margin: 0 0 1.45rem;">
+              Whether you are a conscious household, organic retailer, or bulk food partner, sourcing from Ekatha Farms guarantees authentic provenance and uplifts rural farming families.
+            </p>
+            <button type="button" class="btn btn-primary" data-open-modal="buyer">
+              Partner for Bulk &amp; Retail Supply &rarr;
+            </button>
+          </div>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter produce categories">
+          <button type="button" class="filter-pill active" data-filter="all">All Offerings (8)</button>
+          <button type="button" class="filter-pill" data-filter="spices">Malabar Spices</button>
+          <button type="button" class="filter-pill" data-filter="fresh">Fresh Fruits &amp; Staples</button>
+          <button type="button" class="filter-pill" data-filter="processed">Value-Added Foods</button>
+          <button type="button" class="filter-pill" data-filter="inputs">Agri-Inputs</button>
+        </div>
+
+        <div class="produce-grid reveal" id="produceGrid">
+          <article class="produce-card" data-category="spices">
+            <div class="produce-card__media">
+              <img src="assets/crop-black-pepper.jpg" alt="Sun-dried Wayanad black peppercorns in ceramic bowl" />
+              <span class="produce-card__badge">Wayanad Cluster</span>
+            </div>
+            <div class="produce-card__content">
+              <div>
+                <h3>Wayanad Black Pepper</h3>
+                <p>Bold, high-piperine Karimunda &amp; Panniyur peppercorns, sun-dried cleanly without chemical polish.</p>
+              </div>
+              <div class="produce-card__meta">
+                <span>Dec – Mar</span>
+                <button type="button" class="produce-card__action" data-inquire="Wayanad Black Pepper">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="produce-card" data-category="spices">
+            <div class="produce-card__media">
+              <img src="assets/crop-cardamom.jpg" alt="Fresh emerald green cardamom pods in woven bamboo bowl" />
+              <span class="produce-card__badge">8mm Bold Aroma</span>
+            </div>
+            <div class="produce-card__content">
+              <div>
+                <h3>Green Cardamom Pods</h3>
+                <p>Handpicked emerald pods rich in essential oils, shade-grown beneath native Western Ghats canopies.</p>
+              </div>
+              <div class="produce-card__meta">
+                <span>Aug – Jan</span>
+                <button type="button" class="produce-card__action" data-inquire="Green Cardamom">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="produce-card" data-category="fresh">
+            <div class="produce-card__media">
+              <img src="assets/user-banana-grove.jpg" alt="Sunlit Kerala banana grove glowing in golden morning mist" style="object-position: center 42%;" />
+              <span class="produce-card__badge">Farm Fresh</span>
+            </div>
+            <div class="produce-card__content">
+              <div>
+                <h3>Kerala Nendran Bananas</h3>
+                <p>Naturally ripened, nutrient-rich Nendran &amp; Robusta bunches harvested weekly from member homesteads.</p>
+              </div>
+              <div class="produce-card__meta">
+                <span>Year-Round</span>
+                <button type="button" class="produce-card__action" data-inquire="Kerala Nendran Bananas">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="produce-card" data-category="spices">
+            <div class="produce-card__media">
+              <img src="assets/crop-turmeric.jpg" alt="Freshly sliced golden Wayanad turmeric rhizomes in brass bowl" />
+              <span class="produce-card__badge">High Curcumin</span>
+            </div>
+            <div class="produce-card__content">
+              <div>
+                <h3>Golden Wayanad Turmeric</h3>
+                <p>Vibrant, high-curcumin fingers &amp; stone-milled powder grown naturally in mineral-rich red loam.</p>
+              </div>
+              <div class="produce-card__meta">
+                <span>Jan – Mar</span>
+                <button type="button" class="produce-card__action" data-inquire="Golden Wayanad Turmeric">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="produce-card" data-category="processed">
+            <div class="produce-card__media">
+              <img src="assets/user-coffee-hills.jpg" alt="Farmer tending ripe red coffee cherries overlooking misty Western Ghats hills" style="object-position: center 45%;" />
+              <span class="produce-card__badge">Single-Origin</span>
+            </div>
+            <div class="produce-card__content">
+              <div>
+                <h3>Shade-Grown Malabar Coffee</h3>
+                <p>Ripe-picked Robusta &amp; Arabica cherries intercropped with pepper vines, washed and slow-roasted.</p>
+              </div>
+              <div class="produce-card__meta">
+                <span>Bean / Ground</span>
+                <button type="button" class="produce-card__action" data-inquire="Shade-Grown Malabar Coffee">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="produce-card" data-category="processed">
+            <div class="produce-card__media">
+              <img src="assets/crop-coconut-oil.jpg" alt="Cold-pressed virgin coconut oil bottle beside halved fresh coconut" />
+              <span class="produce-card__badge">Cold-Pressed</span>
+            </div>
+            <div class="produce-card__content">
+              <div>
+                <h3>Virgin Coconut Oil &amp; Copra</h3>
+                <p>Aromatic unrefined oil extracted from mature Kerala coconuts within 24 hours of splitting.</p>
+              </div>
+              <div class="produce-card__meta">
+                <span>Zero Additives</span>
+                <button type="button" class="produce-card__action" data-inquire="Virgin Coconut Oil">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="produce-card" data-category="fresh">
+            <div class="produce-card__media">
+              <img src="assets/user-golden-paddy.jpg" alt="Golden paddy stalks heavy with grain at mountain sunrise" style="object-position: center 52%;" />
+              <span class="produce-card__badge">Heirloom Grain</span>
+            </div>
+            <div class="produce-card__content">
+              <div>
+                <h3>Gandhakasala &amp; Matta Rice</h3>
+                <p>Traditional aromatic Kerala paddy varieties conserved by Ekatha farmer custodians using eco-friendly methods.</p>
+              </div>
+              <div class="produce-card__meta">
+                <span>Unpolished</span>
+                <button type="button" class="produce-card__action" data-inquire="Wayanad Heirloom Rice">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="produce-card" data-category="inputs">
+            <div class="produce-card__media">
+              <img src="assets/user-sprout-soil.jpg" alt="Fresh green sprout growing from rich organic soil inside a farmer's footprint" style="object-position: center 62%;" />
+              <span class="produce-card__badge">For Member Farms</span>
+            </div>
+            <div class="produce-card__content">
+              <div>
+                <h3>Bio-Compost &amp; Nursery Saplings</h3>
+                <p>Community-produced enriched organic manures, coir-pot seedlings, and high-yield grafted spice saplings.</p>
+              </div>
+              <div class="produce-card__meta">
+                <span>Subsidized</span>
+                <button type="button" class="produce-card__action" data-inquire="Organic Agri-Inputs">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Farm-to-Fork Traceability Explorer -->
+    <section class="section section--white" id="traceability">
+      <div class="container">
+        <div class="trace-panel reveal">
+          <div>
+            <span class="eyebrow">Digital Transparency</span>
+            <h2 class="section-title" style="color: #ffffff; margin-top: 0.25rem;">
+              Know Your Farmer. Trace Every Harvest.
+            </h2>
+            <p style="color: rgba(233, 245, 237, 0.88); margin: 0;">
+              Inspired by leading FPO traceability platforms, Ekatha Farms tags every graded crate with a cluster batch code so buyers see the exact Kerala village, harvest window, and quality test status.
+            </p>
+
+            <form class="trace-form" id="traceForm">
+              <input type="text" class="trace-input" id="traceInput" placeholder="Enter Batch ID (e.g. EKF-WYD-2026-041)" aria-label="Batch ID" />
+              <button type="submit" class="btn btn-gold">Verify Batch</button>
+            </form>
+
+            <div class="trace-samples">
+              <span>Try sample batches:</span>
+              <button type="button" class="trace-chip" data-batch="EKF-WYD-2026-041">EKF-WYD-2026-041</button>
+              <button type="button" class="trace-chip" data-batch="EKF-IDK-2026-108">EKF-IDK-2026-108</button>
+              <button type="button" class="trace-chip" data-batch="EKF-PKD-2026-029">EKF-PKD-2026-029</button>
+            </div>
+          </div>
+
+          <div class="trace-result-card" id="traceResultCard" aria-live="polite">
+            <div class="trace-result-head">
+              <div>
+                <small style="color: var(--ink-muted); font-weight: 700;">BATCH CERTIFICATE</small>
+                <h3 style="margin: 0.15rem 0 0; font-size: 1.2rem;" id="traceBatchCode">EKF-WYD-2026-041</h3>
+              </div>
+              <span class="trace-verified" id="traceStatus">&#10003; Residue-Free Verified</span>
+            </div>
+            <div class="trace-grid-info">
+              <div class="trace-kv">
+                <span>Crop &amp; Variety</span>
+                <strong id="traceCrop">Karimunda Black Pepper (Sun-Dried)</strong>
+              </div>
+              <div class="trace-kv">
+                <span>Farmer Cluster</span>
+                <strong id="traceCluster">Sulthan Bathery Cluster, Wayanad (24 Growers)</strong>
+              </div>
+              <div class="trace-kv">
+                <span>Collection Center</span>
+                <strong id="traceHub">Ekatha Packhouse #02 — Meenangadi</strong>
+              </div>
+              <div class="trace-kv">
+                <span>Harvest &amp; Grading Date</span>
+                <strong id="traceDate">14 Feb 2026 • Grade A Bold</strong>
+              </div>
+              <div class="trace-kv">
+                <span>Cultivation Method</span>
+                <strong id="traceMethod">Multi-Tier Shade Agroforestry</strong>
+              </div>
+              <div class="trace-kv">
+                <span>Farmer Revenue Share</span>
+                <strong style="color: var(--green-primary);" id="traceShare">84% Returned to Farmers</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Sustainability & Visual Life-at-Ekatha Gallery -->
+    <section class="section section--tint" id="sustainability">
+      <div class="container">
+        <div class="sustain-grid">
+          <div class="sustain-img-wrap reveal">
+            <img src="assets/sustainability-agroforestry.jpg" alt="Serene Kerala farm rainwater pond with laterite stone steps reflecting the sunrise sky" />
+          </div>
+
+          <div class="reveal">
+            <span class="eyebrow">Climate-Smart Kerala Farming</span>
+            <h2 class="section-title" data-i18n="sustainTitle">Nurturing Soil, Water &amp; Biodiversity for Tomorrow</h2>
+            <p class="section-desc">
+              Kerala’s Western Ghats are an ecological treasure. Ekatha Farms champions regenerative agroforestry and circular farm economics so higher farmer incomes go hand in hand with healthier land.
+            </p>
+
+            <div class="sustain-cards">
+              <div class="sustain-mini">
+                <h4>Solar-Powered Hubs</h4>
+                <p>Clean solar dryers and packhouse roofs cut post-harvest spoilage and diesel dependency.</p>
+              </div>
+              <div class="sustain-mini">
+                <h4>Rainwater &amp; Mulching</h4>
+                <p>Farm ponds, contour trenches, and biomass mulching conserve monsoon moisture year-round.</p>
+              </div>
+              <div class="sustain-mini">
+                <h4>Zero-Waste Upcycling</h4>
+                <p>Coconut husks, banana stems, and spice residue convert into nutrient-rich farm compost.</p>
+              </div>
+              <div class="sustain-mini">
+                <h4>Pollinator Friendly</h4>
+                <p>Botanical pest management protects native stingless bees and boosts orchard pollination.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Life at Ekatha Gallery Mosaic (all 5 unique photos) -->
+        <div style="margin-top: 4.5rem;">
+          <div class="section-head reveal" style="margin-bottom: 1.75rem;">
+            <span class="eyebrow">Inside Our Community</span>
+            <h3 class="section-title" style="font-size: 2rem;">From Wayanad Hills to Packhouse Precision</h3>
+          </div>
+
+          <div class="gallery-mosaic reveal">
+            <button type="button" class="gallery-tile gallery-tile--wide" data-lightbox="assets/gallery-homestead-aerial.jpg" data-caption="Traditional red-tiled Kerala homestead surrounded by coconut palms, pepper vines, and neat laterite vegetable beds">
+              <img src="assets/gallery-homestead-aerial.jpg" alt="Traditional Kerala homestead and vegetable beds at sunrise" />
+              <span class="gallery-tile__caption">Traditional Kerala Homestead (Thottam)</span>
+            </button>
+
+            <button type="button" class="gallery-tile gallery-tile--tall" data-lightbox="assets/user-pepper-climber.jpg" data-caption="Traditional Kerala black pepper harvesting on a bamboo ladder amid lush shade trees">
+              <img src="assets/user-pepper-climber.jpg" alt="Kerala farmer harvesting black pepper on a tall bamboo ladder in green foliage" style="object-position: center 35%;" />
+              <span class="gallery-tile__caption">Traditional Black Pepper Harvest</span>
+            </button>
+
+            <button type="button" class="gallery-tile" data-lightbox="assets/user-coffee-harvest.jpg" data-caption="Hand-picking ripe red Malabar coffee cherries under shade canopies">
+              <img src="assets/user-coffee-harvest.jpg" alt="Overhead view of farmer hand-picking ripe red coffee cherries" style="object-position: center 45%;" />
+              <span class="gallery-tile__caption">Hand-Picked Coffee Cherries</span>
+            </button>
+
+            <button type="button" class="gallery-tile" data-lightbox="assets/packhouse-hub.jpg" data-caption="Hygienic sorting, weighing, and digital batch tagging at our Kerala FPO packhouse">
+              <img src="assets/packhouse-hub.jpg" alt="Packhouse sorting and grading center" />
+              <span class="gallery-tile__caption">Packhouse &amp; QR Grading</span>
+            </button>
+
+            <button type="button" class="gallery-tile" data-lightbox="assets/village-collection-market.jpg" data-caption="Village verandah weighing and ledger recording for bananas, coconuts, and spices">
+              <img src="assets/village-collection-market.jpg" alt="Older farmers weighing bananas and spices on Kerala verandah" />
+              <span class="gallery-tile__caption">Village Verandah Collection Hub</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Community Voices -->
+    <section class="section section--white" id="community">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow">Community Impact</span>
+          <h2 class="section-title" data-i18n="communityTitle">Voices from Our Farming Families</h2>
+          <p class="section-desc">
+            Under Ekatha Foundation, local farmers, women’s collectives, and young agri-entrepreneurs are transforming rural Kerala agriculture together.
+          </p>
+        </div>
+
+        <div class="voices-grid reveal">
+          <article class="voice-card">
+            <p class="voice-quote">
+              Before joining Ekatha Farms, transport and middlemen ate into our pepper and banana margins. Now our village hub grades fairly on the spot, and payments reach our account on time.
+            </p>
+            <div class="voice-author">
+              <div class="voice-avatar">VK</div>
+              <div>
+                <strong>Smt. Valsala Kumari</strong>
+                <span>Spice &amp; Banana Grower • Sulthan Bathery, Wayanad</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="voice-card">
+            <p class="voice-quote">
+              The soil testing and organic bio-input training helped our family revive pepper vines that were struggling with wilt. Ekatha’s field team stands beside us every season.
+            </p>
+            <div class="voice-author">
+              <div class="voice-avatar">JJ</div>
+              <div>
+                <strong>Sri. Joy Joseph</strong>
+                <span>Pepper &amp; Coffee Farmer • Mananthavady</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="voice-card">
+            <p class="voice-quote">
+              As a young graduate returning to my family’s 2-acre homestead, Ekatha Foundation’s agri-entrepreneurship fellowship gave me confidence to build a sustainable shade-grown spice enterprise.
+            </p>
+            <div class="voice-author">
+              <div class="voice-avatar">AK</div>
+              <div>
+                <strong>Sri. Ashwin Krishnan</strong>
+                <span>Youth Agri-Leader • Kalpetta Cluster</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Dual Engagement -->
+    <section class="section" id="join">
+      <div class="container">
+        <div class="dual-cta-grid reveal">
+          <div class="track-card track-card--farmer">
+            <span class="eyebrow" style="background: rgba(242,183,5,0.2); color: #ffe388;">For Farmers &amp; Growers</span>
+            <h3>Become an Ekatha Farms Member</h3>
+            <p style="color: rgba(255,255,255,0.88);">
+              Connect your farm with a supportive Kerala community dedicated to fair value and sustainable growth.
+            </p>
+            <ul>
+              <li>Direct collection &amp; transparent grading at nearest hub</li>
+              <li>Subsidized bio-inputs, soil testing &amp; nursery saplings</li>
+              <li>Agronomist field visits &amp; climate-smart workshops</li>
+              <li>Access to value-addition &amp; women SHG livelihood units</li>
+            </ul>
+            <button type="button" class="btn btn-gold" data-open-modal="farmer">
+              Register as Member Farmer &rarr;
+            </button>
+          </div>
+
+          <div class="track-card track-card--buyer">
+            <span class="eyebrow">For Buyers, Retail &amp; Partners</span>
+            <h3>Source Traceable Kerala Harvests</h3>
+            <p style="color: var(--ink-body);">
+              Partner directly with farmer clusters for fresh produce, Malabar spices, cold-pressed oils, or agro-learning visits.
+            </p>
+            <ul style="color: var(--ink-body);">
+              <li>Consistent bulk &amp; retail grading from Wayanad &amp; Kerala hubs</li>
+              <li>Batch-level traceability back to grower clusters</li>
+              <li>CSR &amp; rural livelihood partnerships with Ekatha Foundation</li>
+              <li>Farm immersion &amp; agro-tourism visits in Wayanad</li>
+            </ul>
+            <button type="button" class="btn btn-primary" data-open-modal="buyer">
+              Connect for Partnerships &amp; Supply &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. Contact Section -->
+    <section class="section section--white" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Get in Touch</span>
+          <h2 class="section-title">Visit Our Wayanad Hub or Write to Ekatha Farms</h2>
+          <p class="section-desc" style="margin-bottom: 1.75rem;">
+            Whether you are a farmer wishing to join a village cluster, a young agri-enthusiast, or a buyer seeking authentic Kerala produce, we’d love to hear from you.
+          </p>
+
+          <div class="pillar-list">
+            <div class="pillar-card">
+              <div class="pillar-card__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h3>Ekatha Farms &amp; Ekatha Foundation Hub</h3>
+                <p>Wayanad District, Kerala — 673121<br />Reg. No. WYD/CA/163/2024 (In Association with WCSS)</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-card__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <h3>Farmer Helpline &amp; Trade Desk</h3>
+                <p>+91 4936 000 000 (Mon–Sat, 9:00 AM – 6:00 PM IST)<br />connect@ekathafarms.org</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card reveal">
+          <h3 style="font-family: var(--font-display); font-size: 1.55rem; margin: 0 0 1.25rem;">Send Us a Message</h3>
+          <form id="contactForm">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="cName">Full Name *</label>
+                <input id="cName" type="text" required placeholder="Your name" />
+              </div>
+              <div class="form-field">
+                <label for="cPhone">Phone / WhatsApp *</label>
+                <input id="cPhone" type="tel" required placeholder="+91 98XXX XXXXX" />
+              </div>
+              <div class="form-field">
+                <label for="cRole">I am a *</label>
+                <select id="cRole" required>
+                  <option value="Farmer / Grower">Farmer / Grower</option>
+                  <option value="Youth / Agri-Volunteer">Youth / Agri-Volunteer</option>
+                  <option value="Wholesale / Retail Buyer">Wholesale / Retail Buyer</option>
+                  <option value="Foundation / CSR Partner">Foundation / CSR Partner</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="cDistrict">District / Location</label>
+                <input id="cDistrict" type="text" placeholder="e.g., Wayanad, Kozhikode, Kochi" />
+              </div>
+              <div class="form-field full">
+                <label for="cMessage">How can we collaborate? *</label>
+                <textarea id="cMessage" rows="4" required placeholder="Share your farm crops, acreage, or inquiry details..."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry &rarr;</button>
+            <div class="form-status" id="contactStatus" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 15. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo-box">
+            <img src="assets/ekatha-farms-logo.png" alt="Ekatha Farms — Empowering Farmers" />
+          </div>
+          <p style="font-size: 0.9rem; margin: 0 0 0.75rem;">
+            A farmer-first agricultural community encouraging sustainable farming across Kerala under <strong>Ekatha Foundation</strong>.
+          </p>
+          <p class="ml-text" style="font-size: 0.86rem; color: #f2b705; margin: 0;">
+            ഏകത ഫാംസ് • ഏകത ഫൗണ്ടേഷൻ (Reg No. WYD/CA/163/2024)
+          </p>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#clusters">Kerala Clusters</a></li>
+            <li><a href="#value-chain">Farm-to-Fork Model</a></li>
+            <li><a href="#produce">Kerala Produce &amp; Spices</a></li>
+            <li><a href="#traceability">Batch Traceability</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Community</h4>
+          <ul class="footer-links">
+            <li><a href="#sustainability">Climate-Smart Farming</a></li>
+            <li><a href="#community">Farmer Stories</a></li>
+            <li><a href="#join" data-open-modal="farmer">Join as a Farmer</a></li>
+            <li><a href="#join" data-open-modal="buyer">Buyer Partnerships</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Ekatha Foundation</h4>
+          <ul class="footer-links">
+            <li>Wayanad, Kerala, India</li>
+            <li>Reg No. WYD/CA/163/2024</li>
+            <li>In Association with WCSS</li>
+            <li>connect@ekathafarms.org</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear">2026</span> Ekatha Farms — An Initiative of Ekatha Foundation. All rights reserved.</span>
+        <span>Empowering Farmers • Rooted in Kerala</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick-Connect Button -->
+  <button type="button" class="fab-connect" data-open-modal="farmer" aria-label="Join Ekatha Farms">
+    <span>+ Join Farmer Network</span>
+  </button>
+
+  <!-- Interactive Membership / Buyer Inquiry Modal -->
+  <div class="modal-backdrop" id="membershipModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="eyebrow" id="modalEyebrow">Ekatha Farms Community</span>
+      <h2 id="modalTitle" style="font-family: var(--font-display); margin: 0 0 0.4rem;">Join Ekatha Farms</h2>
+      <p id="modalDesc" style="color: var(--ink-muted); font-size: 0.92rem; margin: 0 0 1.35rem;">
+        Fill in your details and our Wayanad cluster coordinator will reach out within 24 hours.
+      </p>
+
+      <form id="modalForm">
+        <div class="form-field">
+          <label for="mName">Full Name *</label>
+          <input id="mName" type="text" required placeholder="Enter your name" />
+        </div>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="mPhone">Phone / WhatsApp *</label>
+            <input id="mPhone" type="tel" required placeholder="+91 98XXX XXXXX" />
+          </div>
+          <div class="form-field">
+            <label for="mPlace">Panchayath / District *</label>
+            <input id="mPlace" type="text" required placeholder="e.g., Meenangadi, Wayanad" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="mInterest" id="mInterestLabel">Primary Crops / Acreage *</label>
+          <input id="mInterest" type="text" required placeholder="e.g., Black pepper & banana (1.5 acres)" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application &rarr;</button>
+        <div class="form-status" id="modalStatus" role="status"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo Preview">
+    <div class="modal-dialog lightbox-dialog">
+      <button type="button" class="modal-close" id="lightboxClose" aria-label="Close photo">&times;</button>
+      <img src="" alt="" id="lightboxImg" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
