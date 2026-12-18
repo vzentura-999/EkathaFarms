@@ -2,10 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f3623" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="format-detection" content="telephone=no" />
   <title>Ekatha Farms | Empowering Farmers — Kerala Farmers Community under Ekatha Foundation</title>
   <meta name="description" content="Ekatha Farms is a farmer-first community in Kerala under Ekatha Foundation (Reg No. WYD/CA/163/2024), empowering smallholder farmers through collective farming, fair pricing, sustainable agroforestry, and farm-to-fork traceability." />
   <link rel="icon" type="image/png" href="assets/ekatha-farms-logo.png" />
+  <link rel="apple-touch-icon" href="assets/ekatha-farms-logo.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -65,13 +70,18 @@
         <li><a href="#traceability">Traceability</a></li>
         <li><a href="#sustainability">Sustainability</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li class="nav-mobile-cta">
+          <button type="button" class="btn btn-primary" data-open-modal="farmer" style="width: 100%;">
+            Join Ekatha Farms
+          </button>
+        </li>
       </ul>
 
       <div class="nav-actions">
         <button type="button" class="lang-toggle" id="langToggle" aria-label="Toggle English and Malayalam">
           <span id="langToggleText">EN / മലയാളം</span>
         </button>
-        <button type="button" class="btn btn-primary" data-open-modal="farmer">
+        <button type="button" class="btn btn-primary nav-desktop-cta" data-open-modal="farmer">
           Join Ekatha Farms
         </button>
         <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Open navigation menu" aria-expanded="false">

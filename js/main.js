@@ -100,16 +100,33 @@ document.addEventListener('DOMContentLoaded', () => {
   }, { passive: true });
 
   if (mobileToggle && navLinks) {
-    mobileToggle.addEventListener('click', () => {
+    const closeMobileMenu = () => {
+      navLinks.classList.remove('mobile-open');
+      mobileToggle.setAttribute('aria-expanded', 'false');
+    };
+
+    mobileToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
       const open = navLinks.classList.toggle('mobile-open');
       mobileToggle.setAttribute('aria-expanded', String(open));
     });
 
     navAnchors.forEach((link) => {
-      link.addEventListener('click', () => {
-        navLinks.classList.remove('mobile-open');
-        mobileToggle.setAttribute('aria-expanded', 'false');
-      });
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    navLinks.querySelectorAll('button').forEach((btn) => {
+      btn.addEventListener('click', closeMobileMenu);
+    });
+
+    document.addEventListener('click', (e) => {
+      if (navLinks.classList.contains('mobile-open') && !header.contains(e.target)) {
+        closeMobileMenu();
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 1080) closeMobileMenu();
     });
   }
 
@@ -473,11 +490,13 @@ document.addEventListener('DOMContentLoaded', () => {
     mInterest.value = prefill || '';
     modal.classList.add('open');
     modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
   };
 
   const closeModal = () => {
     modal.classList.remove('open');
     modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
   };
 
   document.querySelectorAll('[data-open-modal]').forEach((trigger) => {
@@ -510,6 +529,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!lightboxModal) return;
     lightboxModal.classList.remove('open');
     lightboxModal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
   };
 
   document.querySelectorAll('[data-lightbox]').forEach((tile) => {
@@ -519,6 +539,7 @@ document.addEventListener('DOMContentLoaded', () => {
       lightboxCaption.textContent = tile.dataset.caption || '';
       lightboxModal.classList.add('open');
       lightboxModal.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('modal-open');
     });
   });
 
