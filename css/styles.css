@@ -52,6 +52,9 @@ html {
   font-size: 16px;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -62,6 +65,8 @@ body {
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
   padding-left: env(safe-area-inset-left);
   padding-right: env(safe-area-inset-right);
 }
@@ -1010,6 +1015,12 @@ main section[id] {
   padding: 0.5rem 0;
 }
 
+.kerala-map-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
 .map-node {
   cursor: pointer;
   transition: transform 0.25s ease;
@@ -1906,6 +1917,52 @@ main section[id] {
   z-index: 3;
 }
 
+main,
+section,
+header,
+footer,
+.top-ribbon,
+.wave-divider {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.hero__grid > *,
+.story-grid > *,
+.clusters-grid > *,
+.value-chain-grid > *,
+.produce-hero-banner > *,
+.trace-panel > *,
+.sustain-grid > *,
+.contact-grid > *,
+.footer-grid > *,
+.dual-cta-grid > * {
+  min-width: 0;
+}
+
+main,
+section,
+header,
+footer,
+.top-ribbon,
+.wave-divider {
+  max-width: 100%;
+}
+
+.hero__grid > *,
+.story-grid > *,
+.clusters-grid > *,
+.value-chain-grid > *,
+.produce-hero-banner > *,
+.trace-panel > *,
+.sustain-grid > *,
+.contact-grid > *,
+.footer-grid > *,
+.dual-cta-grid > * {
+  min-width: 0;
+}
+
 .fab-connect {
   position: fixed;
   bottom: calc(1.1rem + env(safe-area-inset-bottom));
@@ -1923,7 +1980,14 @@ main section[id] {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  transition: transform var(--transition);
+  transition: transform var(--transition), opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.fab-connect.is-hidden-top {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(12px);
 }
 
 .fab-connect:hover {
@@ -1954,7 +2018,10 @@ main section[id] {
   .btn:hover,
   .produce-card:hover,
   .pillar-card:hover,
-  .fab-connect:hover {
+  .fab-connect:hover,
+  .story-media__frame:hover img,
+  .produce-card:hover .produce-card__media img,
+  .gallery-tile:hover img {
     transform: none;
   }
 }
@@ -2059,14 +2126,20 @@ main section[id] {
   }
 
   .top-ribbon {
-    font-size: 0.74rem;
-    padding: 0.45rem 0;
+    font-size: 0.73rem;
+    padding: 0.42rem 0;
   }
 
   .top-ribbon__inner {
     justify-content: center;
     text-align: center;
-    gap: 0.35rem;
+    gap: 0.3rem;
+  }
+
+  .top-ribbon__badge {
+    justify-content: center;
+    flex-wrap: wrap;
+    line-height: 1.4;
   }
 
   .top-ribbon__right {
@@ -2074,44 +2147,193 @@ main section[id] {
   }
 
   .nav-bar {
-    min-height: 68px;
+    min-height: 64px;
+    gap: 0.5rem;
   }
 
   .brand-logo__img {
-    height: 44px;
+    height: 42px;
+    max-width: 135px;
   }
 
   .nav-desktop-cta {
-    display: none;
+    display: none !important;
   }
 
   .lang-toggle {
-    padding: 0.45rem 0.75rem;
-    min-height: 40px;
-    font-size: 0.75rem;
+    padding: 0.42rem 0.7rem;
+    min-height: 38px;
+    font-size: 0.74rem;
   }
 
   .hero {
-    padding: 3rem 0 5.2rem;
+    padding: 2.5rem 0 4.6rem;
     min-height: auto;
   }
 
+  .hero__grid {
+    gap: 2rem;
+    justify-items: center;
+  }
+
+  .hero__grid > div:first-child {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero__eyebrow {
+    font-size: 0.76rem;
+    padding: 0.4rem 0.85rem;
+    margin-bottom: 1rem;
+    justify-content: center;
+  }
+
+  .hero__title {
+    font-size: clamp(1.85rem, 7.2vw, 2.55rem);
+    line-height: 1.12;
+  }
+
+  .hero__sub {
+    font-size: 0.96rem;
+    margin-bottom: 1.5rem;
+    margin-inline: auto;
+  }
+
+  .hero__eyebrow {
+    font-size: 0.76rem;
+    padding: 0.4rem 0.85rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero__title {
+    font-size: clamp(1.85rem, 7.2vw, 2.55rem);
+    line-height: 1.12;
+  }
+
+  .hero__sub {
+    font-size: 0.96rem;
+    margin-bottom: 1.5rem;
+  }
+
   .hero__cta-row {
+    width: 100%;
     flex-direction: column;
     align-items: stretch;
+    gap: 0.75rem;
   }
 
   .hero__cta-row .btn {
     width: 100%;
+    padding: 0.85rem 1.2rem;
+  }
+
+  .hero__trust-pills {
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+    justify-content: center;
+  }
+
+  .hero__trust-pill {
+    font-size: 0.75rem;
+    padding: 0.35rem 0.75rem;
+  }
+
+  .hero-spotlight {
+    width: 100%;
+    transform: none;
+    margin-inline: auto;
+  }
+
+  .section {
+    padding: 3.3rem 0;
+  }
+
+  .section-head {
+    margin-bottom: 2rem;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .section-title {
+    font-size: clamp(1.6rem, 6.2vw, 2.15rem);
+  }
+
+  .section-desc {
+    font-size: 0.96rem;
+  }
+
+  .hero__trust-pills {
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+  }
+
+  .hero__trust-pill {
+    font-size: 0.75rem;
+    padding: 0.35rem 0.75rem;
+  }
+
+  .section {
+    padding: 3.3rem 0;
+  }
+
+  .section-head {
+    margin-bottom: 2rem;
+  }
+
+  .section-title {
+    font-size: clamp(1.6rem, 6.2vw, 2.15rem);
+  }
+
+  .section-desc {
+    font-size: 0.96rem;
   }
 
   .impact-strip-wrap {
-    margin-top: -2.75rem;
+    margin-top: -2.5rem;
   }
 
   .impact-strip {
-    padding: 1.4rem 1.25rem;
-    gap: 1.15rem;
+    padding: 1.35rem 1.15rem;
+    gap: 1.05rem;
+  }
+
+  .impact-stat {
+    text-align: center;
+    padding-right: 0;
+  }
+
+  .story-media,
+  .story-media__frame,
+  .chain-preview,
+  .produce-hero-banner,
+  .sustain-img-wrap {
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .produce-hero-banner__text {
+    align-items: center;
+    text-align: center;
+  }
+
+  .filter-bar {
+    justify-content: center;
+  }
+
+  .footer-grid {
+    text-align: center;
+  }
+
+  .footer-logo-box {
+    margin-inline: auto;
+  }
+
+  .footer-bottom {
+    justify-content: center;
+    text-align: center;
   }
 
   .impact-strip,
@@ -2149,17 +2371,22 @@ main section[id] {
   .produce-hero-banner__text,
   .contact-card,
   .modal-dialog {
-    padding: 1.45rem;
+    padding: 1.35rem;
   }
 
   .trace-panel,
   .track-card,
   .cluster-detail-card {
-    padding: 1.55rem;
+    padding: 1.45rem;
   }
 
   .trace-form {
     flex-direction: column;
+  }
+
+  .trace-input {
+    min-width: 0;
+    width: 100%;
   }
 
   .trace-form .btn {
@@ -2186,8 +2413,8 @@ main section[id] {
   }
 
   .fab-connect {
-    padding: 0.68rem 1rem;
-    font-size: 0.8rem;
+    padding: 0.65rem 1rem;
+    font-size: 0.79rem;
   }
 
   .intro-splash__skip {
@@ -2199,10 +2426,16 @@ main section[id] {
 
 @media (max-width: 380px) {
   .brand-logo__img {
-    height: 38px;
+    height: 36px;
+    max-width: 112px;
+  }
+
+  .lang-toggle {
+    padding: 0.38rem 0.6rem;
+    font-size: 0.7rem;
   }
 
   .hero__title {
-    font-size: 2rem;
+    font-size: 1.72rem;
   }
 }

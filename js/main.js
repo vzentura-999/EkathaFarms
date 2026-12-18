@@ -90,14 +90,22 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileToggle = document.getElementById('mobileToggle');
   const navLinks = document.getElementById('navLinks');
   const navAnchors = navLinks ? Array.from(navLinks.querySelectorAll('a')) : [];
+  const fabConnect = document.querySelector('.fab-connect');
 
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 24) {
+  const updateScrollState = () => {
+    const y = window.scrollY;
+    if (y > 24) {
       header.classList.add('scrolled');
     } else {
       header.classList.remove('scrolled');
     }
-  }, { passive: true });
+    if (fabConnect) {
+      fabConnect.classList.toggle('is-hidden-top', y < 340);
+    }
+  };
+
+  updateScrollState();
+  window.addEventListener('scroll', updateScrollState, { passive: true });
 
   if (mobileToggle && navLinks) {
     const closeMobileMenu = () => {
